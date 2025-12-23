@@ -104,9 +104,6 @@ sudo systemctl enable nginx
    - Веб-сервер работает на стандартном порту 80
 
 5. **Bash-скрипт для проверки доступности порта и файла index.html:**
-   - Установлен nginx на обе машины
-   - Созданы разные index.html для идентификации
-   - Веб-сервер работает на стандартном порту 80
 
 bash
 ```bash
@@ -141,9 +138,6 @@ bash
 sudo chmod +x /usr/local/bin/check_web.sh
 ```
 6. **Настройка Keepalived с секцией vrrp_script:**
-   - Установлен nginx на обе машины
-   - Созданы разные index.html для идентификации
-   - Веб-сервер работает на стандартном порту 80
 bash
 ```bash
 sudo nano /etc/keepalived/keepalived.conf
