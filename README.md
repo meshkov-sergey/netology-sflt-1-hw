@@ -231,3 +231,7 @@ curl 192.168.100.15
 ![Логи Keepalived на backup](img/keepalived-logs-backup.png) - Логи Keepalived на сервере backup (команда: `sudo journalctl -u keepalived --no-pager -n 30`)
 
 ---
+## Автор
+- **Студент**: Мешков Сергей
+- **Курс**: Netology, DevOps
+- **Дата выполнения**: Декабрь 2025
